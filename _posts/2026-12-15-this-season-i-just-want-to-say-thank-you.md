@@ -10,7 +10,7 @@ enclosure_type: video/mp4
 enclosure_time:
 use_youtube_image: false
 youtube_alternate_image: /uploads/this-season-i-just-want-to-say-thank-you-2.jpg
-youtube_code: RBIfvZN1ZlQ
+youtube_code: sxnyNqFbBDw
 ---
 {% include youtube.html %}
 
