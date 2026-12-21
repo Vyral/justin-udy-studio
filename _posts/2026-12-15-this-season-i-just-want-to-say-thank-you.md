@@ -1,7 +1,7 @@
 ---
 layout: post
 title: This Season, I Just Want to Say Thank You
-date: 2026-12-15T05:00:00Z
+date: 2026-12-20T05:00:00Z
 excerpt: A heartfelt thank you for a year of trust, referrals, and the
   relationships that make this work mean something.
 enclosure:
@@ -10,8 +10,10 @@ enclosure_type: video/mp4
 enclosure_time:
 use_youtube_image: false
 youtube_alternate_image: /uploads/this-season-i-just-want-to-say-thank-you-2.jpg
-youtube_code:
+youtube_code: RBIfvZN1ZlQ
 ---
+{% include youtube.html %}
+
 {% include excerpt.html %}
 
 Something about the end of the year makes you slow down.
