@@ -1,6 +1,6 @@
-$color-highlight: $brand-dark;
+$color-highlight: $brand-light;
 $color-background: rgba(0,0,0,0);
-$color-progress: $brand-dark;
+$color-progress: $brand-light;
 $color-text: $brand;
 $color-text-muted: $brand;
 
@@ -13,7 +13,7 @@ $color-text-muted: $brand;
   margin: 0;
   padding: 0;
   position: relative;
-  -webkit-tap-highlight-color: $brand-dark;
+  -webkit-tap-highlight-color: $brand-light;
   text-align: left;
   -webkit-touch-callout: none;
   user-select: none;
