@@ -1,6 +1,8 @@
 ---
 youtube_code: rWIIfdoWWXw
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Today, I want to go over a few essential maintenance tips for the fall and winter months.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/October/Salt+Lake+City+Real+Estate+Agent%3A+How+to+Make+Your+Home+Ready+for+Fall+and+Winter.mp4
 pullquote: YOU ABSOLUTELY DO NOT WANT YOUR FURNACE TO GO OUT WHEN IT’S 10 DEGREES OUTSIDE.
 enclosure_type: video/mp4

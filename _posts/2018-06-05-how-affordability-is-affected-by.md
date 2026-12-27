@@ -1,6 +1,8 @@
 ---
 youtube_code: TXgA7Jcxgsg
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'What do our current increased prices mean to you? If you are an owner, it means that you have more money without even doing anything.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/June/Salt+Lake+City+Real+Estate+Agent-+How+Affordability+is+Affected+by+Increased+Prices.mp4
 pullquote: INCREASED PRICES AFFECT YOUR HOME PERSONALLY BECAUSE YOUR HOME IS NOW GROWING IN EQUITY.
 enclosure_type: video/mp4

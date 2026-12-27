@@ -1,6 +1,8 @@
 ---
 youtube_code: _xmTumf3qS4
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'When you are purchasing a home, you want to have the smoothest transaction possible. There are five roadblocks that can prevent that smooth transaction from happening.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/June/Salt+Lake+City+Real+Estate+Agent-+5+Questions+That+Will+Determine+Which+Home+Upgrades+to+Make.mp4
 pullquote: I COMPLETED A SURVEY OF A PROPERTY THAT I HAD PURCHASED, ONLY TO DISCOVER THAT THE NEIGHBOR HAD ENCROACHED NEARLY 15 FEET INTO MY NEW PROPERTY.
 enclosure_type: video/mp4

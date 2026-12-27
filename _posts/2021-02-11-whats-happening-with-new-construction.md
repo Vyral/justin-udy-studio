@@ -5,6 +5,8 @@ date: 2021-02-11 22:26:00
 tags:
   - Home Buyer Tips
 excerpt: 'Recently, homebuilding has changed. Here’s what you need to know.'
+publish_as_a_podcast: true
+episode_description: 'Recently, homebuilding has changed. Here’s what you need to know.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/What%E2%80%99s+Happening+With+New+Construction_.mp4
 pullquote: >-

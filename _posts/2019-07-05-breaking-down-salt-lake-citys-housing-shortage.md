@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   How is the current housing shortage impacting our Salt Lake City market? Find
   out today with this quick message.
+publish_as_a_podcast: true
+episode_description: >-
+  How is the current housing shortage impacting our Salt Lake City market? Find
+  out today with this quick message.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/July/Salt+Lake+City+Real+Estate+Agent-+Breaking+Down+Salt+Lake+Citys+Housing+Shortage.mp4
 pullquote: >-

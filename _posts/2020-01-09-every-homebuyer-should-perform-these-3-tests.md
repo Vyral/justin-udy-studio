@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Before you decide on making a home purchase, there are a few tests you should
   make sure to do. Here’s why.
+publish_as_a_podcast: true
+episode_description: >-
+  Before you decide on making a home purchase, there are a few tests you should
+  make sure to do. Here’s why.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Every+Homebuyer+Should+Perform+These+3+Tests.mp4
 pullquote: These tests will help you evaluate whether a home is really worth buying.

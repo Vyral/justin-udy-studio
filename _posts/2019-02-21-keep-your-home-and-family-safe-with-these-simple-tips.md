@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   To keep your home and your family safe, there are a few easy tips you can
   follow.
+publish_as_a_podcast: true
+episode_description: >-
+  To keep your home and your family safe, there are a few easy tips you can
+  follow.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/February/Salt+Lake+City+Real+Estate+Agent-+Keep+Your+Home+and+Family+Safe+With+These+Simple+Tips.mp4
 pullquote: Don’t make a criminal’s “job” easy.

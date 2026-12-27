@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Here’s what to do when your appraised value is different from the contract
   price.
+publish_as_a_podcast: true
+episode_description: >-
+  Here’s what to do when your appraised value is different from the contract
+  price.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/What+to+Do+About+a+Low+Appraisal.mp4
 pullquote: >-

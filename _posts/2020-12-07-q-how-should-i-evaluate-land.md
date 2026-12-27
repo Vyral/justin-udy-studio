@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Real Estate
 excerpt: Here are six considerations to make if you want to purchase some land.
+publish_as_a_podcast: true
+episode_description: Here are six considerations to make if you want to purchase some land.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q_+How+Should+I+Evaluate+Land_.mp4
 pullquote: 'An ALTA survey lets you see physical boundaries, easements, and more.'

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   I’m sharing my three main reasons to sell your home in the fall versus waiting
   until spring.
+publish_as_a_podcast: true
+episode_description: >-
+  I’m sharing my three main reasons to sell your home in the fall versus waiting
+  until spring.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/November/3+Reasons+to+Sell+in+the+Fall.mp4
 pullquote: The market right now has the lowest interest rates we’ve ever seen.

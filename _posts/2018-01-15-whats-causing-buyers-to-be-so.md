@@ -1,6 +1,8 @@
 ---
 youtube_code: h1N1PcAWJkY
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'A lot of buyers now are more prone to buying a home than previously. I have a few thoughts about why that is.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/January/Salt+Lake+City+Real+Estate+Agent-+Whats+Causing+Buyers+to+Be+So+Optimistic+Right+Now%253F.mp4
 pullquote: TYPICALLY, THE SUCCESS OF THE MARKET IS TYPICALLY TIED TO ECONOMIC FACTORS AND GROWTH—TWO AREAS IN WHICH WE ARE DOING FANTASTIC.
 enclosure_type: video/mp4

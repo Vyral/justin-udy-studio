@@ -5,6 +5,8 @@ date: 2021-04-29 20:01:00
 tags:
   - Home Seller Tips
 excerpt: Here’s how we showcase your amazing amenities when selling your home.
+publish_as_a_podcast: true
+episode_description: Here’s how we showcase your amazing amenities when selling your home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Home+Staging+Success+Plan_+Amenities.mp4
 pullquote: We want to differentiate your property from the rest.

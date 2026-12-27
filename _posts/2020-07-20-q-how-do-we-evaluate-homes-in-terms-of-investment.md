@@ -5,6 +5,8 @@ date: 2020-07-20 18:05:00
 tags:
   - Home Seller Tips
 excerpt: Here are a few tips to help you maximize your money on your investment.
+publish_as_a_podcast: true
+episode_description: Here are a few tips to help you maximize your money on your investment.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+How+Do+We+Evaluate+Homes+In+Terms+of+Investment_.mp4
 pullquote: The highest and best use of a property depends on the buyer.

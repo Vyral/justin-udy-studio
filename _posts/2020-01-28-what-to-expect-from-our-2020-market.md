@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Today I’m sharing some noteworthy figures from our 2020 Housing Forecast
   Report, and here’s why they bear good news.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I’m sharing some noteworthy figures from our 2020 Housing Forecast
+  Report, and here’s why they bear good news.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/What+to+Expect+from+Our+2020+Market.mp4
 pullquote: >-

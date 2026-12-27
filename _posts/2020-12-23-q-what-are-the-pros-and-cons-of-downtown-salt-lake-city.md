@@ -5,6 +5,8 @@ date: 2020-12-23 21:53:00
 tags:
   - Home Buyer Tips
 excerpt: Here are the pros and cons of living in downtown Salt Lake City.
+publish_as_a_podcast: true
+episode_description: Here are the pros and cons of living in downtown Salt Lake City.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q_+What+Are+the+Pros+and+Cons+of+Downtown+Salt+Lake+City_.mp4
 pullquote: >-

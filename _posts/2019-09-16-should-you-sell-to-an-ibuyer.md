@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Selling to an iBuyer is more convenient than selling on the open market, but
   you won’t be able to get top dollar.
+publish_as_a_podcast: true
+episode_description: >-
+  Selling to an iBuyer is more convenient than selling on the open market, but
+  you won’t be able to get top dollar.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/September/Should+You+Sell+to+an+iBuyer_.mp4
 pullquote: >-

@@ -5,6 +5,8 @@ date: 2020-05-12 19:42:00
 tags:
   - Market Update
 excerpt: The numbers say buyers and sellers can take advantage of our market.
+publish_as_a_podcast: true
+episode_description: The numbers say buyers and sellers can take advantage of our market.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Your+May+Salt+Lake+City+Market+Update.mp4
 pullquote: >-

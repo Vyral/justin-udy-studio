@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Buying a short-term rental property is a wise investment, but there are some
   important factors and rules at play that you won’t want to overlook.
+publish_as_a_podcast: true
+episode_description: >-
+  Buying a short-term rental property is a wise investment, but there are some
+  important factors and rules at play that you won’t want to overlook.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/July/Key+Considerations+of+Purchasing+a+Short-Term+Rental.mp4
 pullquote: >-

@@ -1,6 +1,8 @@
 ---
 youtube_code: MUB8tez3Nx4
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'There are five primary reasons why fall presents a great opportunity to sell your home quickly and for top dollar.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/October/Salt+Lake+City+Real+Estate+Agent-+Take+Advantage+of+Fall+and+Sell+Now.mp4
 pullquote: DURING THIS TIME, A LOT OF OTHER HOME SELLERS END UP TAKING THEIR HOMES OFF THE MARKET.
 enclosure_type: video/mp4

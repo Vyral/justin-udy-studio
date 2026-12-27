@@ -5,6 +5,8 @@ date: 2020-08-17 19:27:00
 tags:
   - Market Update
 excerpt: 'Our Salt Lake City market is strong, and you can take advantage of it.'
+publish_as_a_podcast: true
+episode_description: 'Our Salt Lake City market is strong, and you can take advantage of it.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Exciting+Things+Are+Happening+in+Our+Market.mp4
 pullquote: 'Demand is high and inventory is low, which means prices are soaring.'

@@ -5,6 +5,8 @@ date: 2020-09-24 20:47:00
 tags:
   - Home Seller Tips
 excerpt: Here’s how to execute a 1031 exchange and avoid the gain.
+publish_as_a_podcast: true
+episode_description: Here’s how to execute a 1031 exchange and avoid the gain.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+How+Do+I+Navigate+a+1031+Exchange_.mp4
 pullquote: Don’t defeat the purpose by missing deadlines.

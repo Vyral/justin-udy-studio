@@ -5,6 +5,8 @@ date: 2021-02-23 20:20:00
 tags:
   - Home Buyer Tips
 excerpt: Here’s why pricing is different between modern and traditional homes.
+publish_as_a_podcast: true
+episode_description: Here’s why pricing is different between modern and traditional homes.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Pricing_+Modern+vs.+Traditional+Homes.mp4
 pullquote:

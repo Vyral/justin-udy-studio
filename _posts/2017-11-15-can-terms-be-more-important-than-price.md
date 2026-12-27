@@ -1,6 +1,8 @@
 ---
 youtube_code: rmE3JFzpVkA
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Why should you be paying attention to the terms of the market? Actually, there are a couple of reasons.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/November/Salt+Lake+City+Real+Estate+Agent-+Can+Terms+Be+More+Important+Than+Price%253F.mp4
 pullquote: THE TERMS OF THE MARKET ARE JUST AS VALUABLE AS THE PRICE.
 enclosure_type: video/mp4

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   If you’ve ever wondered how and if it’s possible to time to market, today’s
   message is for you.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’ve ever wondered how and if it’s possible to time to market, today’s
+  message is for you.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/March/Salt+Lake+City+Real+Estate+Agent-+Can+You+Time+the+Real+Estate+Market_.mp4
 pullquote: >-

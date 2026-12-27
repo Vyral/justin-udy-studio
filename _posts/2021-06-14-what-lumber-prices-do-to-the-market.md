@@ -8,6 +8,8 @@ tags:
   - Salt Lake City Real Estate Buyer Tips
   - Salt Lake City Real Estate Seller Tips
 excerpt: Here’s what you need to know about the rising price of building materials.
+publish_as_a_podcast: true
+episode_description: Here’s what you need to know about the rising price of building materials.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/What+Lumber+Prices+Do+to+the+Market.mp4
 pullquote: The market is based on supply and demand.

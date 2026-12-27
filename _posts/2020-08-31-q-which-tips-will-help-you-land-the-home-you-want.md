@@ -5,6 +5,8 @@ date: 2020-08-31 20:33:00
 tags:
   - Home Buyer Tips
 excerpt: These nine tips will help you get the home you want in our market.
+publish_as_a_podcast: true
+episode_description: These nine tips will help you get the home you want in our market.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+Which+Tips+Will+Help+You+Land+the+Home+You+Want_.mp4
 pullquote:

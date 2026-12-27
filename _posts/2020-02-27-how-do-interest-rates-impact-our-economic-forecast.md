@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   In part three of our economic forecast series, we’re looking at interest
   rates. Here’s why they’ll make a big impact in the 2020 market.
+publish_as_a_podcast: true
+episode_description: >-
+  In part three of our economic forecast series, we’re looking at interest
+  rates. Here’s why they’ll make a big impact in the 2020 market.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/How+Do+Interest+Rates+Impact+Our+Economic+Forecast_.mp4
 pullquote: You can get an affordable home in a good area right now.

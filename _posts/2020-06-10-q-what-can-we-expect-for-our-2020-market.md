@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Now that the country is starting to reopen and we’re able to go out a little
   more, what does our market look like?
+publish_as_a_podcast: true
+episode_description: >-
+  Now that the country is starting to reopen and we’re able to go out a little
+  more, what does our market look like?
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+What+Can+We+Expect+For+Our+2020+Market_.mp4
 pullquote: 'Looking ahead, we anticipate positive trends in our market.'

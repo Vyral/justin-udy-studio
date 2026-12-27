@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Price, presentation, and perception are the three components that drive a home
   sale.
+publish_as_a_podcast: true
+episode_description: >-
+  Price, presentation, and perception are the three components that drive a home
+  sale.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/December/What+to+Remember+When+Selling+Your+Home.mp4
 pullquote: 'When listing your home, think about price, presentation, and perception.'

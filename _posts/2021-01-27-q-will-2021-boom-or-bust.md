@@ -5,6 +5,8 @@ date: 2021-01-27 21:46:00
 tags:
   - Market Update
 excerpt: 'The outlook for 2021 is stellar, and here’s why.'
+publish_as_a_podcast: true
+episode_description: 'The outlook for 2021 is stellar, and here’s why.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Q_+Will+2021+Boom%2C+or+Bust_.mp4
 pullquote:

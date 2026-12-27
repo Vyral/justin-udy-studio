@@ -5,6 +5,8 @@ date: 2022-01-10 19:40:18
 tags:
   - Home Buyer Tips
 excerpt: Why are we seeing more value-add opportunities?
+publish_as_a_podcast: true
+episode_description: Why are we seeing more value-add opportunities?
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2022/Value-Add+Opportunities+in+Today%E2%80%99s+Market.mp4
 pullquote: >-

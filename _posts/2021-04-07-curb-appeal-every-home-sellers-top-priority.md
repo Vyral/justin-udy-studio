@@ -5,6 +5,8 @@ date: 2021-04-07 20:13:00
 tags:
   - Home Seller Tips
 excerpt: Here’s what you can do to make your home’s exterior look its best.
+publish_as_a_podcast: true
+episode_description: Here’s what you can do to make your home’s exterior look its best.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Curb+Appeal_+Every+Home+Seller%E2%80%99s+Top+Priority.mp4
 pullquote: >-

@@ -8,6 +8,11 @@ excerpt: >-
   Whether you’re buying or renting a property within an HOA now or sometime in
   the future, there are some key points you’ll need to be aware of, and I’ll
   highlight them for you today.
+publish_as_a_podcast: true
+episode_description: >-
+  Whether you’re buying or renting a property within an HOA now or sometime in
+  the future, there are some key points you’ll need to be aware of, and I’ll
+  highlight them for you today.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/August/An+Explanation+of+All+Things+HOA.mp4
 pullquote: >-

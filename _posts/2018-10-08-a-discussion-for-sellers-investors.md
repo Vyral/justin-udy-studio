@@ -1,6 +1,8 @@
 ---
 youtube_code: u_dy_1miIOs
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Are you thinking of selling your home or investing in real estate? My recent Facebook Live interview discusses both of these topics in depth.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/October/Salt+Lake+City+Real+Estate+Agent-+A+Discussion+for+Sellers+%2526+Investors.mp4
 pullquote: DON’T WAIT TO BUY REAL ESTATE—BUY REAL ESTATE AND WAIT.
 enclosure_type: video/mp4

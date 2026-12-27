@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   In continuation of our economic forecast for 2020, today I’ll talk about what
   we can expect in terms of affordable housing, condos, and townhomes this year.
+publish_as_a_podcast: true
+episode_description: >-
+  In continuation of our economic forecast for 2020, today I’ll talk about what
+  we can expect in terms of affordable housing, condos, and townhomes this year.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/2020+Forecast-+Townhomes+%26+Condominiums.mp4
 pullquote: >-

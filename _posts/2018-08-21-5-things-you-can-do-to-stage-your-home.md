@@ -1,6 +1,8 @@
 ---
 youtube_code: XQpbDPzqqOo
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Today I am sharing five decorating and staging tips to help maximize the value of your home.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/August/Salt+Lake+City+Real+Estate+Agent-+5+Things+You+Can+Do+to+Stage+Your+Home.mp4
 pullquote: YOU NEED TO MAKE SURE THAT YOUR PROPERTY IS SPOTLESS BOTH INSIDE AND OUT AS WELL AS ELIMINATE ALL ODORS.
 enclosure_type: video/mp4

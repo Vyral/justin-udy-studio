@@ -4,6 +4,8 @@ title: Avoid These 3 Top Mistakes People Are Making
 date: 2022-12-13 05:00:00
 tags:
 excerpt: Three mistakes that buyers, sellers, and investors are making today.
+publish_as_a_podcast: true
+episode_description: Three mistakes that buyers, sellers, and investors are making today.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2022/Avoid+These+3+Top+Mistakes+People+Are+Making.mp4
 pullquote: Make sure you have the information you need to take action safely.

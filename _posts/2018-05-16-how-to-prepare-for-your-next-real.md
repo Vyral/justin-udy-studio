@@ -1,6 +1,8 @@
 ---
 youtube_code: ugygnkZb-lU
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'If you’re thinking about investing in real estate in order to build wealth, you’re not alone. Here are some tips that will get you started off on the right foot.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/May/Salt+Lake+City+Real+Estate+Agent-+How+to+Prepare+for+Your+Next+Real+Estate+Investment.mp4
 pullquote: INVESTING IN REAL ESTATE IS A FANTASTIC WAY TO BUILD WEALTH.
 enclosure_type: video/mp4

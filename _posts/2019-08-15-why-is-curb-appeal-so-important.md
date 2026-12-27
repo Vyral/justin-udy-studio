@@ -5,6 +5,8 @@ date: 2019-08-15 19:35:00
 tags:
   - Home Seller Tips
 excerpt: Curb appeal is essential to today’s home sellers. Here’s why.
+publish_as_a_podcast: true
+episode_description: Curb appeal is essential to today’s home sellers. Here’s why.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/August/Why+Is+Curb+Appeal+so+Important_.mp4
 pullquote: Our goal is to make the property look and feel amazing.

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   The year is nearly over, but there are still great opportunities out there in
   the real estate market for buyers and sellers. Here’s what I’ve been seeing.
+publish_as_a_podcast: true
+episode_description: >-
+  The year is nearly over, but there are still great opportunities out there in
+  the real estate market for buyers and sellers. Here’s what I’ve been seeing.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/November/Your+Salt+Lake+City+Fall+Market+Update.mp4
 pullquote: There’s a great opportunity out there for home sellers.

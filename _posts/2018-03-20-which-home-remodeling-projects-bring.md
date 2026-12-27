@@ -1,6 +1,8 @@
 ---
 youtube_code: hKCoefZdB18
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Which remodel projects will bring the highest returns when you list your home? Let’s take a look at the results of a recent study.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/March/Salt+Lake+City+Real+Estate+Agent-+Which+Home+Remodeling+Projects+Bring+the+Best+Return%253F.mp4
 pullquote: BEFORE YOU MAKE ANY MAJOR REMODELS, PLEASE COME TO US FOR GUIDANCE.
 enclosure_type: video/mp4

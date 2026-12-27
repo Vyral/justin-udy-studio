@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Our market is undergoing a bit of a shift, but this is normal and nothing to
   be alarmed about.
+publish_as_a_podcast: true
+episode_description: >-
+  Our market is undergoing a bit of a shift, but this is normal and nothing to
+  be alarmed about.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/December/Salt+Lake+City+Real+Estate+Agent-+Is+Our+Market+Undergoing+a+Shift%253F.mp4
 pullquote: >-

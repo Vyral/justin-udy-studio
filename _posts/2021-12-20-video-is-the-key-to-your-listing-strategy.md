@@ -5,6 +5,8 @@ date: 2021-12-20 20:21:48
 tags:
   - Home Seller Tips
 excerpt: Here’s why video is so important when you market your home.
+publish_as_a_podcast: true
+episode_description: Here’s why video is so important when you market your home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Video+Is+The+Key+To+Your+Listing+Strategy.mp4
 pullquote: >-

@@ -1,6 +1,8 @@
 ---
 youtube_code: 1dpJNR-592Y
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Do you know what it takes to buy a home? Today I have five tips to share about the home buying process.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/May/Salt+Lake+City+Real+Estate+Agent-+5+Steps+in+the+Home+Buying+Process.mp4
 pullquote: SET A PARAMETER, THEN WE CAN HELP YOU LOOK FOR A HOME.
 enclosure_type: video/mp4

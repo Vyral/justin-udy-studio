@@ -1,6 +1,8 @@
 ---
 youtube_code: lZxrG9G2tIE
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'f you are using a loan to finance your home purchase, there are three mistakes you need to avoid if you want to close on the property.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/September/Dont+Make+These+3+Common+Homebuyer+Mistakes+-+Salt+Lake+City+Real+Estate+Agent.mp4
 pullquote: WAIT UNTIL YOU HAVE THE KEYS IN YOUR HAND BEFORE YOU MAKE ANY LARGE PURCHASES.
 enclosure_type: video/mp4

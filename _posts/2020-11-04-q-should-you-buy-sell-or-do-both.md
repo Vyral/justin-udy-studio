@@ -5,6 +5,8 @@ date: 2020-11-04 21:30:00
 tags:
   - Home Seller Tips
 excerpt: 'Here are your options when buying a home, selling a home, or both.'
+publish_as_a_podcast: true
+episode_description: 'Here are your options when buying a home, selling a home, or both.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+Should+You+Buy%2C+Sell%2C+or+Do+Both_.mp4
 pullquote: A pre-approval is the first thing you should get.

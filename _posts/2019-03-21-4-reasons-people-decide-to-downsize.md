@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   Downsizing is a popular option for many home sellers. Here are a few reasons
   why.
+publish_as_a_podcast: true
+episode_description: >-
+  Downsizing is a popular option for many home sellers. Here are a few reasons
+  why.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/March/Salt+Lake+City+Real+Estate+Agent-+4+Reasons+People+Decide+to+Downsize.mp4
 pullquote: Downsizing can create additional financial opportunities for you.

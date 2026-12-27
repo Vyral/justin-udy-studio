@@ -1,6 +1,8 @@
 ---
 youtube_code: i-fMACSLSxs
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'To know which upgrades you should make to your home, there are five questions you need to ask yourself.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/June/Salt+Lake+City+Real+Estate+Agent-+5+Questions+That+Will+Determine+Which+Home+Upgrades+to+Make.mp4
 pullquote: ASKING THESE QUESTIONS CAN HELP YOU BUILD WEALTH THROUGH REAL ESTATE.
 enclosure_type: video/mp4

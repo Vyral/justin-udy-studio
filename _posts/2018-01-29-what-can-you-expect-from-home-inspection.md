@@ -1,6 +1,8 @@
 ---
 youtube_code: awXrhqBmqFk
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Today, I’ll be going over what you should expect from the home inspection process.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/January/Salt+Lake+City+Real+Estate+Agent-+What+Can+You+Expect+From+a+Home+Inspection%253F.mp4
 pullquote: A HOME INSPECTOR IS GOING TO FIND SOMETHING WRONG, EVEN IF THE HOME IS A NEW CONSTRUCTION.
 enclosure_type: video/mp4

@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Home Seller Tips
 excerpt: Here’s why permits are important when buying and selling real estate.
+publish_as_a_podcast: true
+episode_description: Here’s why permits are important when buying and selling real estate.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/When+to+Pull+Permits+in+Real+Estate.mp4
 pullquote: >-

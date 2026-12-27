@@ -1,6 +1,8 @@
 ---
 youtube_code: d0vtoFsRKTQ
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'As a buyer, there are five things you need to do to get the house you want in our current market.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/September/What+5+Strategies+Must+You+Follow+to+Get+the+Home+You+Want%253F+-+Salt+Lake+City+Real+Estate+Agent.mp4
 pullquote: BE READY TO MOVE QUICKLY IF YOU SEE A HOME YOU LIKE.
 enclosure_type: video/mp4

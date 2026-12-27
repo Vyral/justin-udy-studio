@@ -4,6 +4,8 @@ title: A Checklist For Securing Your Home
 date: 2019-10-28 00:00:00
 tags:
 excerpt: Today I’m sharing six tips to prepare your home for the coming cold months.
+publish_as_a_podcast: true
+episode_description: Today I’m sharing six tips to prepare your home for the coming cold months.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/October/A+Checklist+For+Securing+Your+Home.mp4
 pullquote: >-

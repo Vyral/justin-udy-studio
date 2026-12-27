@@ -1,6 +1,8 @@
 ---
 youtube_code: Z1Idimx3PmM
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Our market right now is seeing a lot of growth. But, does this growth point to potential issues on the horizon?'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/January/Salt+Lake+City+Real+Estate+Agent-+Is+the+History+of+Our+Market+Bound+to+Repeat+Itself%253F.mp4
 pullquote: THE BOTTOM LINE IS THAT OUR CURRENT REAL ESTATE MARKET IS STILL GOING STRONG.
 enclosure_type: video/mp4

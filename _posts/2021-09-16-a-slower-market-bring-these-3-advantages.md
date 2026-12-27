@@ -5,6 +5,8 @@ date: 2021-09-16 17:15:53
 tags:
   - Market Update
 excerpt: The market slowdown is actually healthy because of these 3 reasons.
+publish_as_a_podcast: true
+episode_description: The market slowdown is actually healthy because of these 3 reasons.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/A+Slower+Market+Bring+These+3+Advantages.mp4
 pullquote: >-

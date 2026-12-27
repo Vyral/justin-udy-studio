@@ -5,6 +5,8 @@ date: 2021-03-24 20:57:00
 tags:
   - Home Buyer Tips
 excerpt: Here are five tips that every new construction buyer should keep in mind.
+publish_as_a_podcast: true
+episode_description: Here are five tips that every new construction buyer should keep in mind.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Preparing+for+a+New+Construction+Purchase.mp4
 pullquote: >-

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Our area suffers from a winter inversion, but there are a few tips you can
   follow to protect yourself from it.
+publish_as_a_podcast: true
+episode_description: >-
+  Our area suffers from a winter inversion, but there are a few tips you can
+  follow to protect yourself from it.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/January/Salt+Lake+City+Real+Estate+Agent-+Protect+Yourself+From+the+Winter+Inversion.mp4
 pullquote: >-

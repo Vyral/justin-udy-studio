@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   There’s a lot of misinformation out there about the home buying process, so
   today we’re going to debunk five of the most common real estate myths.
+publish_as_a_podcast: true
+episode_description: >-
+  There’s a lot of misinformation out there about the home buying process, so
+  today we’re going to debunk five of the most common real estate myths.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/August/The+Top+5+Home+Buying+Myths+Debunked.mp4
 pullquote: It’s never too early to start planning for your next home purchase.

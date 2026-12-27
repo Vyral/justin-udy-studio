@@ -5,6 +5,8 @@ date: 2021-05-28 20:36:44
 tags:
   - Home Buyer Tips
 excerpt: How you can solve first-time homebuyer issues with a better property.
+publish_as_a_podcast: true
+episode_description: How you can solve first-time homebuyer issues with a better property.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/First-Time+Homebuyer+Dilemmas.mp4
 pullquote: >-

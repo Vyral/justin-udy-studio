@@ -5,6 +5,8 @@ date: 2021-11-11 22:17:16
 tags:
     - Home Buyer Tips
 excerpt: Here’s how you can use the BRRRR strategy to level up your investments.
+publish_as_a_podcast: true
+episode_description: Here’s how you can use the BRRRR strategy to level up your investments.
 enclosure: >-
     https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/What%E2%80%99s+The+Best+Way+To+Invest+In+Property_.mp4
 pullquote: >-

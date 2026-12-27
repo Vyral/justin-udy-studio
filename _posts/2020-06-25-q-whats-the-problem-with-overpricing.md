@@ -5,6 +5,8 @@ date: 2020-06-25 16:48:00
 tags:
   - Home Seller Tips
 excerpt: 'Overpricing may feel harmless, but the outcomes are actually damaging.'
+publish_as_a_podcast: true
+episode_description: 'Overpricing may feel harmless, but the outcomes are actually damaging.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+Whats+the+Problem+With+Overpricing_.mp4
 pullquote:

@@ -5,6 +5,8 @@ date: 2019-01-08 18:14:34
 tags:
   - Real Estate
 excerpt: Make 2019 your best year yet by setting and reaching your goals.
+publish_as_a_podcast: true
+episode_description: Make 2019 your best year yet by setting and reaching your goals.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/December/Salt+Lake+City+Real+Estate+Agent-+How+to+Accomplish+Your+2019+Goals.mp4
 pullquote: We can put ourselves in a place where we can bless the lives of others.

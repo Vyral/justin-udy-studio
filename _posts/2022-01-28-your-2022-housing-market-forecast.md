@@ -5,6 +5,8 @@ date: 2022-01-28 22:57:39
 tags:
   - Market Update
 excerpt: Here are five things to know about the 2022 market to come.
+publish_as_a_podcast: true
+episode_description: Here are five things to know about the 2022 market to come.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2022/Your+2022+Housing+Market+Forecast.mp4
 pullquote: The market will grow in 2022, just not as much as it did in 2021.

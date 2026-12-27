@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Salt Lake City has a lot of great things going for it right now, and today I’d
   like to share how these factors have benefited our real estate market.
+publish_as_a_podcast: true
+episode_description: >-
+  Salt Lake City has a lot of great things going for it right now, and today I’d
+  like to share how these factors have benefited our real estate market.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/June/Salt+Lake+City+Real+Estate+Agent-+The+Impact+of+Job+Growth+in+Salt+Lake+City.mp4
 pullquote: >-
